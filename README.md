@@ -50,6 +50,8 @@ More in [How to use it](docs/usage.md).
 | [How it works](docs/how-it-works.md) | The hub, the direct connection and how a transfer runs |
 | [Security](docs/security.md) | What the server can see, and what a room code gives access to |
 
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Stack
 
 | Part | Built with |
@@ -63,3 +65,5 @@ More in [How to use it](docs/usage.md).
 ## Source
 
 The code is in a private repository. This one holds the documentation, pictures and demo.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
